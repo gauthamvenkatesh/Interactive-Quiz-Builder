@@ -402,9 +402,6 @@ If you encounter any issues or have questions:
 
 ## ❓ FAQ
 
-**Q: Can I use this commercially?**
-A: Yes, this project is MIT licensed and can be used commercially.
-
 **Q: How is data stored?**
 A: All data is stored locally in your browser's localStorage. No data is sent to external servers.
 
