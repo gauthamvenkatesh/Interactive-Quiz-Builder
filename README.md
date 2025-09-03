@@ -398,7 +398,7 @@ If you encounter any issues or have questions:
 1. Check the [FAQ section](#faq)
 2. Search existing [GitHub Issues](https://github.com/yourusername/interactive-quiz-builder/issues)
 3. Create a new issue if needed
-4. Contact: your.email@example.com
+4. Contact: connect@gauthamvenkatesh.com
 
 ## ❓ FAQ
 
